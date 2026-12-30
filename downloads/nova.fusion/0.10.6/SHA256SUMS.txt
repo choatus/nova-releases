@@ -1,0 +1,7 @@
+75be85cd176ea3836337f1fa1042f4d5337b0b3f75aa22cb5114a7f5271cbf3e  NovaFusion-0.10.6-Android.apk
+82dd40040b4661c4bd76d592ec297168d07914aeb939fb59ca3b73a59b9cb2ab  NovaFusion-0.10.6-Android.zip
+597ae775816572bfdd221de5a81aae26c9f1d3c6beb9bc0110a1b8bf386ce053  NovaFusion-0.10.6-Browser.zip
+99ddcbef5d867c26b8f537b7835b006b8da3c8833c69db10b9a80b031fd68ee2  NovaFusion-0.10.6-Linux-ARM64.zip
+ac21d9b9f73ea53708522e78c2882e2e83185f9bc78b466fe15257cb7a5069dd  NovaFusion-0.10.6-Linux-x64.zip
+9bc6680add9f49de2c24715f06e2ffc3fd0020a5f0f5bcfa429d89ab1524ac38  NovaFusion-0.10.6-Windows-ARM64.zip
+7e3542f153645d84c0c36f86dc4cbf12ebfbbbcaf2b376147587b0bc32abf73a  NovaFusion-0.10.6-Windows-x64.zip
